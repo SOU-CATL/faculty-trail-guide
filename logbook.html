@@ -13,7 +13,7 @@
     .logbook-module-title{font-family:var(--font-head);font-size:1.25rem;font-weight:600;color:var(--ink);margin:0}
     .logbook-module-title em{font-style:italic;font-weight:400;color:var(--red)}
     .logbook-module-tool{font-size:.85rem;color:var(--ink-3);margin-left:auto}
-    .logbook-module.coming-soon-module{border-style:dashed;opacity:.72}
+    .logbook-module.coming-soon-module{border-style:dashed}
     .progress-bar-wrap{background:var(--paper-2);border-radius:var(--r-pill);height:10px;overflow:hidden;margin:1.5rem 0 .5rem}
     .progress-bar-fill{height:100%;background:var(--red);border-radius:var(--r-pill);transition:width .4s ease;width:0%}
     .progress-label{font-size:.82rem;color:var(--ink-3);margin-bottom:0}
@@ -59,11 +59,10 @@
 <nav><div class="nav-inner">
   <a class="nav-brand" href="index.html"><img src="assets/catl-mark.png" alt="CATL"><span>The Faculty <em>Trail Guide</em></span></a>
   <ul class="nav-links">
-    <li><a href="index.html">Home</a></li><li><a href="path.html">Pick Your Path</a></li>
+    <li><a href="index.html">Home</a></li><li><a href="path.html">How It Works</a></li>
     <li><a href="module1.html">Module 1</a></li><li><a href="module2.html">Module 2</a></li>
     <li><a href="module3.html">Module 3</a></li><li><a href="module4.html">Module 4</a></li>
-    <li><a href="logbook.html" class="active">Logbook</a></li>
-    <li><a href="basecamp.html">Base Camp</a></li><li><a href="resources.html">Resources</a></li>
+    <li><a href="logbook.html" class="active">Logbook</a></li><li><a href="resources.html">Resources</a></li>
   </ul>
 </div></nav>
 
@@ -120,9 +119,9 @@
     <div class="logbook-module-header">
       <span class="logbook-module-num">Module 3</span>
       <h3 class="logbook-module-title">Clearing the <em>Overgrowth</em></h3>
-      <span class="logbook-module-tool">Brickfield Accessibility Toolkit &middot; Opening July 2026</span>
+      <span class="logbook-module-tool">Brickfield Accessibility Toolkit &middot; Coming Soon</span>
     </div>
-    <p style="font-size:.95rem;color:var(--ink-3);margin:0;">Checklist items will appear here when Module 3 opens in July. In the meantime, work through the <a href="module3.html">DE Federal Requirements Checklist</a>.</p>
+    <p style="font-size:.95rem;color:var(--ink-3);margin:0;">Checklist items will appear here when Module 3 opens. In the meantime, work through the <a href="module3.html">DE Federal Requirements Checklist</a>.</p>
   </div>
 
   <div class="logbook-module">
@@ -141,23 +140,24 @@
 
   <!-- SHARE CALLOUT -->
   <div class="share-callout">
-    <h3>Share Your <em>Field Guide Memories</em></h3>
-    <p>Print this logbook (see link below) and email it to <a href="mailto:catl@sou.edu">catl@sou.edu</a>. We want to collect your trophies — the moments that surprised you, the student response that stuck with you, the thing you'll carry into fall.</p>
+    <h3>Reflect on <em>Your Trail</em></h3>
+    <p>This logbook is yours to keep. Take a moment to capture what you noticed — the moment that surprised you, the student response that stuck with you, the change you'll carry into your next course.</p>
+    <p>Want to talk it through? Email <a href="mailto:catl@sou.edu">catl@sou.edu</a> to set up an optional 1:1 consultation with CATL. Bring your logbook and we'll help you plan your next steps.</p>
     <p style="font-size:.88rem;color:var(--ink-3);">You can jot your notes below before printing, or just write on the printed copy.</p>
     <div class="memory-lines">
-      <p>Something that surprised me on the trail this summer:</p>
+      <p>Something that surprised me on the trail:</p>
       <input class="memory-line" type="text" placeholder="&nbsp;" aria-label="Something that surprised me">
       <input class="memory-line" type="text" placeholder="&nbsp;" aria-label="line 2">
-      <p style="margin-top:.5rem;">One thing I'll carry into fall:</p>
-      <input class="memory-line" type="text" placeholder="&nbsp;" aria-label="One thing I will carry into fall">
+      <p style="margin-top:.5rem;">One thing I'll carry into my next course:</p>
+      <input class="memory-line" type="text" placeholder="&nbsp;" aria-label="One thing I will carry into my next course">
       <input class="memory-line" type="text" placeholder="&nbsp;" aria-label="line 2">
     </div>
   </div>
 
   <div class="completion-banner" id="completionBanner">
     <h2>You made it to the <em>summit</em>.</h2>
-    <p>Nine trail markers. All checked. Print this logbook and send it to <strong>catl@sou.edu</strong> — your logbook is your proof of the hike.</p>
-    <div class="stamp"><span>SOU Trail</span><span>Guide</span><span class="stamp-year">2026</span><span>Complete</span></div>
+    <p>Nine trail markers. All checked. Print this logbook as a record of your hike — and if you'd like to talk about what's next, email <strong>catl@sou.edu</strong> for a 1:1 consultation.</p>
+    <div class="stamp"><span>SOU Trail</span><span>Guide</span><span class="stamp-year" id="stampYear"></span><span>Complete</span></div>
   </div>
 
 </div></div>
@@ -165,16 +165,16 @@
 <div class="trail-divider"><span class="dot"></span></div>
 
 <div class="section section-deep" style="text-align:center;"><div class="section-inner">
-  <p class="manifesto" style="font-size:1.25rem;">Print your logbook and send it to <em>catl@sou.edu</em> — we want to celebrate your trail.</p>
+  <p class="manifesto" style="font-size:1.25rem;">Your logbook is yours to keep. Want a guide for the next stretch? Email <em>catl@sou.edu</em> for a 1:1 consultation.</p>
   <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-    <a href="basecamp.html" class="btn btn-white">View Base Camp Dates &rarr;</a>
+    <a href="mailto:catl@sou.edu?subject=Faculty%20Trail%20Guide%20consultation" class="btn btn-white">Request a Consultation &rarr;</a>
     <button class="print-btn" onclick="window.print()">&#128438; Print Logbook</button>
   </div>
 </div></div>
 
 <footer>
   <div class="footer-mark"><img src="assets/catl-mark.png" alt="CATL"><span>The Faculty <em style="color:var(--red);font-style:italic;font-weight:500;">Trail Guide</em></span></div>
-  <div>SOU Summer 2026 &nbsp;&middot;&nbsp; CATL | Disability Resources</div>
+  <div>Self-paced &nbsp;&middot;&nbsp; CATL | Disability Resources</div>
   <div class="footer-credit">Center for the Advancement of Teaching &amp; Learning &middot; Southern Oregon University</div>
 </footer>
 
@@ -194,6 +194,7 @@
     if(saved[c.id])c.checked=true;
     c.addEventListener('change',function(){saved[c.id]=c.checked;localStorage.setItem(key,JSON.stringify(saved));up();});
   });
+  var y=document.getElementById('stampYear');if(y)y.textContent=new Date().getFullYear();
   up();
 })();
 </script>

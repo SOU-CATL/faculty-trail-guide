@@ -23,7 +23,7 @@
   /* Ink */
   --ink:        #2A1F1A;   /* primary text — warm near-black */
   --ink-2:      #5C4F47;   /* secondary text */
-  --ink-3:      #8A7B70;   /* tertiary, captions */
+  --ink-3:      #6B5D53;   /* tertiary, captions — darkened for WCAG AA 4.5:1 */
   --rule:       rgba(42, 31, 26, 0.12);
   --rule-2:     rgba(42, 31, 26, 0.22);
 
@@ -711,7 +711,7 @@ a:hover { text-decoration-color: var(--red); }
   margin-bottom: 2rem;
   letter-spacing: 0.04em;
 }
-.breadcrumb a { color: var(--ink-2); text-decoration: none; }
+.breadcrumb a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; }
 .breadcrumb a:hover { color: var(--red); }
 .breadcrumb .sep { margin: 0 0.45rem; color: var(--rule-2); }
 
