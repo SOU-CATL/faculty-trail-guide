@@ -9,7 +9,8 @@
 </head>
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main">
   <div class="nav-inner">
     <a class="nav-brand" href="index.html">
       <img src="assets/catl-mark.png" alt="CATL">
@@ -17,7 +18,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="path.html" class="active">How It Works</a></li>
+      <li><a href="path.html" class="active" aria-current="page">How It Works</a></li>
       <li><a href="module1.html">Module 1</a></li>
       <li><a href="module2.html">Module 2</a></li>
       <li><a href="module3.html">Module 3</a></li>
@@ -27,6 +28,8 @@
     </ul>
   </div>
 </nav>
+
+<main id="main" tabindex="-1">
 
 <header class="hero hero-paper" style="padding-top:4.5rem; padding-bottom:3rem;">
   <div class="hero-inner" style="grid-template-columns: 1fr;">
@@ -91,6 +94,8 @@
     <p class="manifesto" style="font-size:1.75rem;">Every module leads to your <a href="logbook.html" style="color:inherit; text-decoration:underline;"><em>Logbook</em></a>.<br>It's yours to keep — and to bring to a 1:1 with CATL if you'd like.</p>
   </div>
 </div>
+
+</main>
 
 <footer>
   <div class="footer-mark">

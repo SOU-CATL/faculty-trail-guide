@@ -27,7 +27,8 @@
 </head>
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main">
   <div class="nav-inner">
     <a class="nav-brand" href="index.html">
       <img src="assets/catl-mark.png" alt="CATL">
@@ -37,7 +38,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="path.html">How It Works</a></li>
       <li><a href="module1.html">Module 1</a></li>
-      <li><a href="module2.html" class="active">Module 2</a></li>
+      <li><a href="module2.html" class="active" aria-current="page">Module 2</a></li>
       <li><a href="module3.html">Module 3</a></li>
       <li><a href="module4.html">Module 4</a></li>
       <li><a href="logbook.html">Logbook</a></li>
@@ -45,6 +46,8 @@
     </ul>
   </div>
 </nav>
+
+<main id="main" tabindex="-1">
 
 <header class="hero hero-paper" style="padding-top:4.5rem; padding-bottom:3rem;">
   <div class="hero-inner" style="grid-template-columns: 1fr;">
@@ -178,6 +181,8 @@
     </div>
   </div>
 </div>
+
+</main>
 
 <footer>
   <div class="footer-mark">

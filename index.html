@@ -9,14 +9,15 @@
 </head>
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main">
   <div class="nav-inner">
     <a class="nav-brand" href="index.html">
       <img src="assets/catl-mark.png" alt="CATL">
       <span>The Faculty <em>Trail Guide</em></span>
     </a>
     <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
       <li><a href="path.html">How It Works</a></li>
       <li><a href="module1.html">Module 1</a></li>
       <li><a href="module2.html">Module 2</a></li>
@@ -27,6 +28,8 @@
     </ul>
   </div>
 </nav>
+
+<main id="main" tabindex="-1">
 
 <!-- HERO -->
 <header class="hero hero-paper">
@@ -138,6 +141,8 @@
     </div>
   </div>
 </div>
+
+</main>
 
 <footer>
   <div class="footer-mark">

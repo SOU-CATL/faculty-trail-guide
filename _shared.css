@@ -796,3 +796,16 @@ footer a:hover { color: var(--red-dark); }
 .side-trail h3 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
 .side-trail ol { margin: 0.5rem 0 1rem 1.25rem; }
 .side-trail ol li { margin-bottom: 0.6rem; }
+
+/* ---------- ACCESSIBILITY HELPERS ---------- */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 1rem; top: -100px; z-index: 1000;
+  background: var(--ink); color: var(--white); padding: 0.6rem 1rem;
+  border-radius: 4px; font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 1rem; }
+main:focus { outline: none; }

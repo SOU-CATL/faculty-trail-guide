@@ -18,7 +18,7 @@
 
     .alt-path { background:var(--paper-2); border-radius:var(--r-md); padding:2rem 2.25rem; max-width:680px; margin:0 auto; border-left:4px solid #1a5c2e; }
     .alt-path-eyebrow { font-size:0.8rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#1a5c2e; margin-bottom:0.5rem; }
-    .alt-path h3 { font-family:var(--font-head); font-size:1.35rem; color:var(--ink); margin:0 0 0.75rem; }
+    .alt-path h2 { font-family:var(--font-head); font-size:1.35rem; font-weight:600; line-height:1.25; letter-spacing:-0.01em; color:var(--ink); margin:0 0 0.75rem; }
     .alt-path p { color:var(--ink-2); line-height:1.65; margin-bottom:0.85rem; }
     .alt-path ul { margin:0.5rem 0 1rem 1.25rem; color:var(--ink-2); line-height:1.65; }
     .alt-path ul li { margin-bottom:0.3rem; }
@@ -31,7 +31,8 @@
 </head>
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main">
   <div class="nav-inner">
     <a class="nav-brand" href="index.html">
       <img src="assets/catl-mark.png" alt="CATL">
@@ -42,13 +43,15 @@
       <li><a href="path.html">How It Works</a></li>
       <li><a href="module1.html">Module 1</a></li>
       <li><a href="module2.html">Module 2</a></li>
-      <li><a href="module3.html" class="active">Module 3</a></li>
+      <li><a href="module3.html" class="active" aria-current="page">Module 3</a></li>
       <li><a href="module4.html">Module 4</a></li>
       <li><a href="logbook.html">Logbook</a></li>
       <li><a href="resources.html">Resources</a></li>
     </ul>
   </div>
 </nav>
+
+<main id="main" tabindex="-1">
 
 <header class="hero hero-paper" style="padding-top:4.5rem; padding-bottom:3rem;">
   <div class="hero-inner" style="grid-template-columns: 1fr;">
@@ -92,7 +95,7 @@
   <div class="section-inner">
     <div class="alt-path">
       <p class="alt-path-eyebrow">An Alternative Path — Start Here Now</p>
-      <h3>While You Wait: Check Your Course Against Federal Requirements</h3>
+      <h2>While You Wait: Check Your Course Against Federal Requirements</h2>
       <p>
         The trail ahead isn't closed — it's under construction. If you teach online, the best preparation you can do
         before Brickfield launches is to understand exactly what your course needs to meet
@@ -132,6 +135,8 @@
     </div>
   </div>
 </div>
+
+</main>
 
 <footer>
   <div class="footer-mark">
