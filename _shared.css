@@ -775,3 +775,24 @@ footer a:hover { color: var(--red-dark); }
   }
   .nav-links a { flex: 0 0 auto; }
 }
+
+/* ---------- Side Trail (optional extension activities) ---------- */
+.side-trail {
+  border: 2px dashed var(--sand);
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  padding: 2rem 2.25rem;
+}
+.side-trail-eyebrow {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #1a5c2e; margin-bottom: 0.5rem;
+}
+.side-trail h2 { margin-top: 0; }
+.side-trail ul { margin: 0.5rem 0 1rem 1.25rem; }
+.side-trail li { margin-bottom: 0.6rem; }
+.side-trail a { color: #1a5c2e; text-decoration: underline; text-underline-offset: 2px; }
+.side-trail .side-trail-credit { font-size: 0.9rem; color: var(--ink-3); margin-top: 1rem; }
+@media (max-width: 640px) { .side-trail { padding: 1.5rem 1.25rem; } }
+.side-trail h3 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
+.side-trail ol { margin: 0.5rem 0 1rem 1.25rem; }
+.side-trail ol li { margin-bottom: 0.6rem; }
