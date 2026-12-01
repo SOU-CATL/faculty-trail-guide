@@ -797,6 +797,43 @@ footer a:hover { color: var(--red-dark); }
 .side-trail ol { margin: 0.5rem 0 1rem 1.25rem; }
 .side-trail ol li { margin-bottom: 0.6rem; }
 
+/* Collapsible side trail: <details class="side-trail side-trail-collapsible"> */
+.side-trail-collapsible { padding: 0; }
+.side-trail-collapsible > summary {
+  list-style: none; cursor: pointer;
+  display: grid; grid-template-columns: 1fr auto; column-gap: 1rem; align-items: center;
+  padding: 1.5rem 2.25rem;
+  border-radius: var(--r-lg);
+}
+.side-trail-collapsible > summary::-webkit-details-marker { display: none; }
+.side-trail-collapsible > summary .side-trail-eyebrow { display: block; grid-column: 1; }
+.side-trail-collapsible > summary .side-trail-title {
+  grid-column: 1; display: block;
+  font-family: var(--font-head); font-size: clamp(1.4rem, 2.6vw, 1.8rem); font-weight: 600;
+  line-height: 1.2; letter-spacing: -0.015em; color: var(--ink);
+}
+.side-trail-collapsible > summary .side-trail-title em { font-style: italic; font-weight: 400; color: var(--red); }
+.side-trail-collapsible > summary .side-trail-toggle {
+  grid-column: 2; grid-row: 1 / span 2;
+  font-size: 0.9rem; font-weight: 700; color: #1a5c2e; white-space: nowrap;
+}
+.side-trail-collapsible > summary .side-trail-toggle::after { content: "Show steps ＋"; }
+.side-trail-collapsible[open] > summary .side-trail-toggle::after { content: "Hide steps −"; }
+.side-trail-collapsible > summary:hover { background: var(--paper-2); }
+.side-trail-collapsible > summary:focus-visible { outline: 3px solid #1a5c2e; outline-offset: 2px; }
+.side-trail-collapsible .side-trail-body { padding: 0 2.25rem 2rem; }
+@media (max-width: 640px) {
+  .side-trail-collapsible { padding: 0; }
+  .side-trail-collapsible > summary { padding: 1.25rem; }
+  .side-trail-collapsible .side-trail-body { padding: 0 1.25rem 1.5rem; }
+}
+
+kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em;
+  background: var(--paper-2); border: 1px solid var(--sand); border-bottom-width: 2px;
+  border-radius: 4px; padding: 0.05em 0.4em; color: var(--ink);
+}
+
 /* ---------- ACCESSIBILITY HELPERS ---------- */
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
